@@ -37,6 +37,7 @@
     { "name": "gitk" },
     { "name": "simplefs" },
     { "name": "datacat" },
-    { "name": "relix" }
+    { "name": "relix" },
+    { "name": "bitchat" }
   ]
 }
