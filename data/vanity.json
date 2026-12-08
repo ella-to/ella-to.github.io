@@ -36,6 +36,7 @@
     { "name": "gundb" },
     { "name": "gitk" },
     { "name": "simplefs" },
-    { "name": "datacat" }
+    { "name": "datacat" },
+    { "name": "relix" }
   ]
 }
