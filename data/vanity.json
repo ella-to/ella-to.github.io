@@ -38,6 +38,7 @@
     { "name": "simplefs" },
     { "name": "datacat" },
     { "name": "relix" },
-    { "name": "bitchat" }
+    { "name": "bitchat" },
+    { "name": "uiext" }
   ]
 }
